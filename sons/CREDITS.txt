@@ -1,0 +1,5 @@
+Sons du grimoire, tous sous licence CC0 (domaine public), téléchargés sur OpenGameArt.org le 25/11/2026 :
+- page1-8.wav, reliure.wav : « Book Flip Sounds » (BookFlip_SFX.zip), https://opengameart.org/content/book-flip-sounds
+- feu.wav : « Fireplace Sound loop » (fire.wav), https://opengameart.org/content/fireplace-sound-loop
+- pluie.ogg : « Rain (loopable) » (Rain OGG.zip, piste 3), https://opengameart.org/content/rain-loopable
+Convertis en mono et normalisés ; la boucle du feu est fondue sur 1,5 s pour ne pas avoir de coupure.
